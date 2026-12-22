@@ -22,7 +22,14 @@ The deterministic results concern aggregation losses relative to specified bench
 
 ### Manuscript and reproducibility
 
-The full manuscript, including the technical correction appendix, is available as a [PDF in this repository](./strata_forecasting_publication.pdf) and as a [published preprint on Zenodo](https://doi.org/10.5281/zenodo.25470263). Source code and data are not included in this repository at this time.
+The full manuscript, including the technical correction appendix, is available as a [PDF in this repository](./strata_forecasting_publication.pdf) and as a [published preprint on Zenodo](https://doi.org/10.5281/zenodo.25470263). The original empirical forecasting implementation and its data are not included in this repository at this time. The new Lean verification source and compiler transcript are available below.
+
+### Lean 4 mathematical verification (22 December 2026)
+
+- [Verification report (PDF)](./lean-verification/Strata-Lean-Verification.pdf)
+- [Lean source and reproduction instructions](./lean-verification/README.md) · [Complete source ZIP](./lean-verification/Strata-Lean-Verification.zip) · [Compiler transcript](./lean-verification/checked.log)
+
+Lean 4.19.0 accepted 37 formal statements, including the full endpoint interval and nonemptiness theorem (Theorem 1), the Brier-loss identities, credit accounting, and the corrected five-forecast inequality. Theorems 2–5 have checked components, but are not fully formalized end to end. This verification is not independent peer review and does not certify the empirical backtests or forecasting implementation.
 
 ### Citation
 

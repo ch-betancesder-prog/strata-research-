@@ -14,4 +14,12 @@ This preprint studies online probability forecasting with delayed outcomes, squa
 
 **Publication status:** Public preprint, not peer reviewed. The original note is accompanied by technical corrections. In particular, the shared-pool accounting invariant does not alone imply an ordinary single-run fixed-expert regret bound for concurrent predictions. The empirical results and source code have not been independently audited.
 
-**Suggested citation:** Strata Research (2026). *Forecasting with Delayed Evidence*. Research preprint. https://doi.org/10.5281/zenodo.25470263. [PDF](./strata_forecasting_publication.pdf).
+
+### Lean 4 mathematical verification (22 December 2026)
+
+- [Verification report (PDF)](./lean-verification/Strata-Lean-Verification.pdf)
+- [Lean source and reproduction instructions](./lean-verification/README.md) · [Complete source ZIP](./lean-verification/Strata-Lean-Verification.zip) · [Compiler transcript](./lean-verification/checked.log)
+
+Lean 4.19.0 accepted 37 formal statements, including the full endpoint interval and nonemptiness theorem (Theorem 1), the Brier-loss identities, credit accounting, and the corrected five-forecast inequality. Theorems 2–5 have checked components, but are not fully formalized end to end. This verification is not independent peer review and does not certify the empirical backtests or forecasting implementation.
+
+**Suggested citation:** Betances, D. (2026). *Forecasting with Delayed Evidence*. Zenodo. https://doi.org/10.5281/zenodo.25470263. [PDF](./strata_forecasting_publication.pdf).
