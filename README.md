@@ -8,7 +8,7 @@
 
 [Research overview and mathematical qualifications](./PUBLICATION.md)
 
-**Zenodo DOI:** [10.5281/zenodo.25470263](https://doi.org/10.5281/zenodo.25470263)
+**Zenodo DOI (v2, with Lean verification):** [10.5281/zenodo.25541249](https://doi.org/10.5281/zenodo.25541249) · [Original v1](https://doi.org/10.5281/zenodo.25470263)
 
 This preprint studies online probability forecasting with delayed outcomes, squared/Brier loss, expert aggregation, threshold constraints, and coherent forecasts. It also reports exploratory financial forecasting experiments.
 
@@ -17,9 +17,11 @@ This preprint studies online probability forecasting with delayed outcomes, squa
 
 ### Lean 4 mathematical verification (22 December 2026)
 
+[Zenodo v2 (original paper and Lean supplements)](https://doi.org/10.5281/zenodo.25541249)
+
 - [Verification report (PDF)](./lean-verification/Strata-Lean-Verification.pdf)
 - [Lean source and reproduction instructions](./lean-verification/README.md) · [Complete source ZIP](./lean-verification/Strata-Lean-Verification.zip) · [Compiler transcript](./lean-verification/checked.log)
 
 Lean 4.19.0 accepted 37 formal statements, including the full endpoint interval and nonemptiness theorem (Theorem 1), the Brier-loss identities, credit accounting, and the corrected five-forecast inequality. Theorems 2–5 have checked components, but are not fully formalized end to end. This verification is not independent peer review and does not certify the empirical backtests or forecasting implementation.
 
-**Suggested citation:** Betances, D. (2026). *Forecasting with Delayed Evidence*. Zenodo. https://doi.org/10.5281/zenodo.25470263. [PDF](./strata_forecasting_publication.pdf).
+**Suggested citation for v2:** Betances, D. (2026). *Forecasting with Delayed Evidence* (v2). Zenodo. https://doi.org/10.5281/zenodo.25541249. [PDF](./strata_forecasting_publication.pdf).
