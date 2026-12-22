@@ -26,6 +26,8 @@ The full manuscript, including the technical correction appendix, is available a
 
 ### Lean 4 mathematical verification (22 December 2026)
 
+[Zenodo v2 (original paper and Lean supplements)](https://doi.org/10.5281/zenodo.25541249)
+
 - [Verification report (PDF)](./lean-verification/Strata-Lean-Verification.pdf)
 - [Lean source and reproduction instructions](./lean-verification/README.md) · [Complete source ZIP](./lean-verification/Strata-Lean-Verification.zip) · [Compiler transcript](./lean-verification/checked.log)
 
@@ -33,7 +35,7 @@ Lean 4.19.0 accepted 37 formal statements, including the full endpoint interval 
 
 ### Citation
 
-Betances, D. (2026). *Forecasting with Delayed Evidence*. Zenodo. [https://doi.org/10.5281/zenodo.25470263](https://doi.org/10.5281/zenodo.25470263).
+Betances, D. (2026). *Forecasting with Delayed Evidence* (v2). Zenodo. [https://doi.org/10.5281/zenodo.25541249](https://doi.org/10.5281/zenodo.25541249). The [original v1](https://doi.org/10.5281/zenodo.25470263) remains available.
 
 ### Status
 
