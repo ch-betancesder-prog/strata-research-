@@ -22,11 +22,11 @@ The deterministic results concern aggregation losses relative to specified bench
 
 ### Manuscript and reproducibility
 
-The original manuscript and a corrections appendix were prepared as PDFs in the accompanying ChatGPT conversation. **The PDF has not yet been uploaded to this GitHub repository.** This README is a public research landing page, not a substitute for the full manuscript. Source code and data are also not included at this time.
+The full manuscript, including the technical correction appendix, is available as a [PDF in this repository](./strata_forecasting_publication.pdf) and as a [published preprint on Zenodo](https://doi.org/10.5281/zenodo.25470263). Source code and data are not included in this repository at this time.
 
 ### Citation
 
-Strata Research. (2026). *Forecasting with Delayed Evidence*. Research preprint, version with technical qualifications. No DOI assigned.
+Betances, D. (2026). *Forecasting with Delayed Evidence*. Zenodo. [https://doi.org/10.5281/zenodo.25470263](https://doi.org/10.5281/zenodo.25470263).
 
 ### Status
 
